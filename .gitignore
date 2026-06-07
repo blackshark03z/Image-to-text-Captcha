@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# API keys (sensitive)
+api_keys.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
